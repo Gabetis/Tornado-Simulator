@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571985729689",
+    "project_id": "test-7852f",
+    "storage_bucket": "test-7852f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571985729689:android:1fb67a645cb4324a564008",
+        "android_client_info": {
+          "package_name": "com.company.TornadoSimulator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI9mYOBLxC6FBbau-BW3u5jtja-jWDl-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
